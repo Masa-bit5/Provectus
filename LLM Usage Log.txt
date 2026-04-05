@@ -1,0 +1,15 @@
+Alati korišćeni:
+
+ChatGPT (GPT-4) za generisanje:
+SQL / tabela sheme
+Pandas funkcija za čišćenje i analizu
+Streamlit dashboard template
+
+Primer prompt-a koji sam koristila:
+
+“Napiši Python funkciju koja učitava JSON telemetry podatke, čisti prazne vrednosti, dodaje timestamp i hour kolonu.”
+
+Validacija AI koda:
+
+ručno provereni izlazi na manjim subset-ovima podataka
+grafici iz Streamlit dashboard-a su provereni da prikazuju korektne podatke
